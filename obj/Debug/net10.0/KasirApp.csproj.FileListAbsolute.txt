@@ -1,0 +1,14 @@
+C:\Users\HP\KasirApp\obj\Debug\net10.0\KasirApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\KasirApp\obj\Debug\net10.0\KasirApp.AssemblyInfoInputs.cache
+C:\Users\HP\KasirApp\obj\Debug\net10.0\KasirApp.AssemblyInfo.cs
+C:\Users\HP\KasirApp\obj\Debug\net10.0\KasirApp.csproj.CoreCompileInputs.cache
+C:\Users\HP\KasirApp\bin\Debug\net10.0\KasirApp.exe
+C:\Users\HP\KasirApp\bin\Debug\net10.0\KasirApp.deps.json
+C:\Users\HP\KasirApp\bin\Debug\net10.0\KasirApp.runtimeconfig.json
+C:\Users\HP\KasirApp\bin\Debug\net10.0\KasirApp.dll
+C:\Users\HP\KasirApp\bin\Debug\net10.0\KasirApp.pdb
+C:\Users\HP\KasirApp\obj\Debug\net10.0\KasirApp.dll
+C:\Users\HP\KasirApp\obj\Debug\net10.0\refint\KasirApp.dll
+C:\Users\HP\KasirApp\obj\Debug\net10.0\KasirApp.pdb
+C:\Users\HP\KasirApp\obj\Debug\net10.0\KasirApp.genruntimeconfig.cache
+C:\Users\HP\KasirApp\obj\Debug\net10.0\ref\KasirApp.dll
